@@ -112,7 +112,7 @@ export function articleJsonLd(input: {
       '@id': `${SITE_URL}/#organization`,
       name: BUSINESS.name || SITE_NAME,
       url: SITE_URL,
-      logo: { '@type': 'ImageObject', url: `${SITE_URL}/favicon.svg` },
+      logo: { '@type': 'ImageObject', url: `${SITE_URL}/assets/brand/tidy-company-logo.png` },
     },
     mainEntityOfPage: { '@type': 'WebPage', '@id': canonicalUrl(input.path) },
   };
@@ -128,7 +128,7 @@ export function coreJsonLd() {
     '@id': `${SITE_URL}/#organization`,
     name: BUSINESS.name || SITE_NAME,
     url: SITE_URL,
-    logo: `${SITE_URL}/favicon.svg`,
+    logo: `${SITE_URL}/assets/brand/tidy-company-logo.png`,
   };
   if (BUSINESS.email) org.email = BUSINESS.email;
   if (BUSINESS.phone) org.telephone = BUSINESS.phone;
