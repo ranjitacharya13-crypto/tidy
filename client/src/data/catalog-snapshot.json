@@ -1,0 +1,907 @@
+{
+  "categories": [
+    {
+      "slug": "cleaning",
+      "name": "Home Cleaning",
+      "tagline": "Deep cleans, spotless results",
+      "description": "Full-home deep cleaning, bathroom and kitchen detailing, sofa care and move-in cleans by trained cleaning crews.",
+      "icon": "sparkles",
+      "accent": "mint",
+      "order": 1
+    },
+    {
+      "slug": "pest-control",
+      "name": "Pest Control",
+      "tagline": "A pest-free home",
+      "description": "General pest control plus targeted cockroach, termite and bed bug treatments with safe, low-odour methods.",
+      "icon": "bug",
+      "accent": "lime",
+      "order": 2
+    },
+    {
+      "slug": "electrician",
+      "name": "Electrician",
+      "tagline": "Safe fixes, same day",
+      "description": "Switches, sockets, fans, lights, wiring checks and inverter installation support listed with clear package scope.",
+      "icon": "zap",
+      "accent": "amber",
+      "order": 3
+    },
+    {
+      "slug": "plumbing",
+      "name": "Plumbing",
+      "tagline": "Leaks solved quickly",
+      "description": "Tap repairs, leak detection, drain unclogging, toilet fixes and water tank cleaning at your doorstep.",
+      "icon": "droplets",
+      "accent": "sky",
+      "order": 4
+    }
+  ],
+  "services": [
+    {
+      "slug": "deep-home-cleaning",
+      "name": "Deep Home Cleaning",
+      "categorySlug": "cleaning",
+      "summary": "Room-by-room deep clean with machines, scrubbers and food-safe supplies.",
+      "description": "A thorough whole-home reset. Our crew works room by room, degreasing kitchens, scrubbing bathrooms, vacuuming soft furnishings and wiping every reachable surface. Best for festive prep, spring cleaning or moving in.",
+      "badge": "Most booked",
+      "highlights": [
+        "Machine scrubbing for floors",
+        "Eco-safe surface cleaners",
+        "Room-by-room checklist"
+      ],
+      "includes": [
+        "Dusting and wiping of all rooms",
+        "Bathroom and kitchen deep clean",
+        "Floor scrubbing and vacuuming"
+      ],
+      "excludes": [
+        "Painting or wall repairs",
+        "Exterior windows above ground floor"
+      ],
+      "packages": [
+        {
+          "id": "deep-home-cleaning-p1",
+          "name": "1 BHK",
+          "price": 2499,
+          "durationMins": 240,
+          "description": "Up to 2 rooms, 1 hall, 1 kitchen, 1 bathroom",
+          "popular": true
+        },
+        {
+          "id": "deep-home-cleaning-p2",
+          "name": "2 BHK",
+          "price": 3499,
+          "durationMins": 330,
+          "description": "Up to 3 rooms, 1 hall, 1 kitchen, 2 bathrooms",
+          "popular": true
+        },
+        {
+          "id": "deep-home-cleaning-p3",
+          "name": "3 BHK",
+          "price": 4499,
+          "durationMins": 420,
+          "description": "Up to 4 rooms, 1 hall, 1 kitchen, 3 bathrooms",
+          "popular": false
+        }
+      ],
+      "popular": true,
+      "rating": 4.8,
+      "reviewCount": 3860
+    },
+    {
+      "slug": "bathroom-deep-cleaning",
+      "name": "Bathroom Deep Cleaning",
+      "categorySlug": "cleaning",
+      "summary": "Intense descaling, tile scrubbing and fixture polishing for bathrooms.",
+      "description": "Targets hard-water stains, soap scum and grime. We scrub tiles, descale taps and showerheads, clean sanitaryware and finish with a disinfectant wipe-down.",
+      "badge": "Bestseller",
+      "highlights": [
+        "Hard-water stain removal",
+        "Disinfectant finish",
+        "Fixtures polished"
+      ],
+      "includes": [
+        "Tile and grout scrubbing",
+        "Sanitaryware cleaning",
+        "Mirror and fixture polishing"
+      ],
+      "excludes": [
+        "Drain blockage repair",
+        "Sealant or grout replacement"
+      ],
+      "packages": [
+        {
+          "id": "bathroom-deep-cleaning-p1",
+          "name": "1 bathroom",
+          "price": 499,
+          "durationMins": 60,
+          "description": "Ideal for regular deep cleaning",
+          "popular": true
+        },
+        {
+          "id": "bathroom-deep-cleaning-p2",
+          "name": "2 bathrooms",
+          "price": 899,
+          "durationMins": 110,
+          "description": "Save ₹99 on the second bathroom",
+          "popular": true
+        },
+        {
+          "id": "bathroom-deep-cleaning-p3",
+          "name": "3 bathrooms",
+          "price": 1299,
+          "durationMins": 160,
+          "description": "For larger homes and guest bathrooms",
+          "popular": false
+        }
+      ],
+      "popular": true,
+      "rating": 4.8,
+      "reviewCount": 6410
+    },
+    {
+      "slug": "kitchen-deep-cleaning",
+      "name": "Kitchen Deep Cleaning",
+      "categorySlug": "cleaning",
+      "summary": "Degrease counters, cabinets, chimney exteriors and appliances.",
+      "description": "A focused kitchen detail: degreasing tiles and counters, cleaning cabinet exteriors, wiping appliances and polishing the sink area. Add chimney cleaning for a complete reset.",
+      "badge": null,
+      "highlights": [
+        "Degreasing of tiles and counters",
+        "Cabinet exterior wipe-down",
+        "Sink and tap polishing"
+      ],
+      "includes": [
+        "Counter and backsplash cleaning",
+        "Cabinet exterior cleaning",
+        "Appliance exterior wipe-down"
+      ],
+      "excludes": [
+        "Inside-oven cleaning",
+        "Chimney motor dismantling"
+      ],
+      "packages": [
+        {
+          "id": "kitchen-deep-cleaning-p1",
+          "name": "Standard",
+          "price": 899,
+          "durationMins": 90,
+          "description": "Kitchen surfaces, cabinets and sink",
+          "popular": true
+        },
+        {
+          "id": "kitchen-deep-cleaning-p2",
+          "name": "With chimney",
+          "price": 1199,
+          "durationMins": 120,
+          "description": "Adds chimney exterior and filter cleaning",
+          "popular": true
+        }
+      ],
+      "popular": false,
+      "rating": 4.7,
+      "reviewCount": 2210
+    },
+    {
+      "slug": "sofa-carpet-cleaning",
+      "name": "Sofa & Carpet Cleaning",
+      "categorySlug": "cleaning",
+      "summary": "Shampoo and extraction cleaning that lifts stains and odours.",
+      "description": "Upholstery-safe shampooing with machine extraction. We pre-treat spots, clean seams and cushions, and leave fabric fresh without soaking it through.",
+      "badge": null,
+      "highlights": [
+        "Fabric-safe shampoo",
+        "Spot and stain pre-treatment",
+        "Fast-dry extraction"
+      ],
+      "includes": [
+        "Vacuuming and pre-treatment",
+        "Shampoo and extraction",
+        "Cushion and seam detailing"
+      ],
+      "excludes": [
+        "Leather restoration",
+        "Structural repairs"
+      ],
+      "packages": [
+        {
+          "id": "sofa-carpet-cleaning-p1",
+          "name": "3-seater sofa",
+          "price": 699,
+          "durationMins": 60,
+          "description": "One sofa up to 3 seats",
+          "popular": true
+        },
+        {
+          "id": "sofa-carpet-cleaning-p2",
+          "name": "5-seater sofa",
+          "price": 1099,
+          "durationMins": 90,
+          "description": "Three-seater plus two-seater",
+          "popular": true
+        },
+        {
+          "id": "sofa-carpet-cleaning-p3",
+          "name": "Carpet (up to 5x7 ft)",
+          "price": 499,
+          "durationMins": 45,
+          "description": "Add-on for one medium carpet",
+          "popular": false
+        }
+      ],
+      "popular": false,
+      "rating": 4.7,
+      "reviewCount": 1580
+    },
+    {
+      "slug": "move-in-cleaning",
+      "name": "Move-in / Move-out Cleaning",
+      "categorySlug": "cleaning",
+      "summary": "Empty-home cleaning before keys change hands.",
+      "description": "Designed for empty homes. We clean cupboards inside and out, scrub floors, detail bathrooms and kitchens, and remove construction dust before you move in or hand over.",
+      "badge": null,
+      "highlights": [
+        "Inside-cupboard cleaning",
+        "Construction dust removal",
+        "Bathroom and kitchen detailing"
+      ],
+      "includes": [
+        "Cupboards and wardrobes inside/out",
+        "Full floor and skirting cleaning",
+        "Kitchen and bathroom deep clean"
+      ],
+      "excludes": [
+        "Wall painting",
+        "Moving furniture or packing"
+      ],
+      "packages": [
+        {
+          "id": "move-in-cleaning-p1",
+          "name": "1 BHK",
+          "price": 3499,
+          "durationMins": 300,
+          "description": "Empty home up to 1 BHK",
+          "popular": true
+        },
+        {
+          "id": "move-in-cleaning-p2",
+          "name": "2 BHK",
+          "price": 4499,
+          "durationMins": 360,
+          "description": "Empty home up to 2 BHK",
+          "popular": true
+        }
+      ],
+      "popular": false,
+      "rating": 4.7,
+      "reviewCount": 640
+    },
+    {
+      "slug": "general-pest-control",
+      "name": "General Pest Control",
+      "categorySlug": "pest-control",
+      "summary": "Broad-spectrum treatment for ants, spiders and silverfish.",
+      "description": "Odour-light spray treatment along skirting, cracks and entry points. Safe for pets and children once surfaces dry.",
+      "badge": "Most booked",
+      "highlights": [
+        "Low-odour formulation",
+        "Entry-point treatment",
+        "Scope explained before booking"
+      ],
+      "includes": [
+        "Inspection",
+        "Skirting and crack spray",
+        "Package-scope treatment"
+      ],
+      "excludes": [
+        "Termite treatment",
+        "Rodent trapping"
+      ],
+      "packages": [
+        {
+          "id": "general-pest-control-p1",
+          "name": "1 BHK",
+          "price": 899,
+          "durationMins": 60,
+          "description": "Up to 1 BHK",
+          "popular": true
+        },
+        {
+          "id": "general-pest-control-p2",
+          "name": "2 BHK",
+          "price": 1199,
+          "durationMins": 75,
+          "description": "Up to 2 BHK",
+          "popular": false
+        },
+        {
+          "id": "general-pest-control-p3",
+          "name": "3 BHK",
+          "price": 1499,
+          "durationMins": 90,
+          "description": "Up to 3 BHK",
+          "popular": false
+        }
+      ],
+      "popular": true,
+      "rating": 4.7,
+      "reviewCount": 2140
+    },
+    {
+      "slug": "cockroach-treatment",
+      "name": "Cockroach Treatment",
+      "categorySlug": "pest-control",
+      "summary": "Gel and spray treatment for kitchens and bathrooms.",
+      "description": "Targeted gel baiting in cabinets and spray along harbourage areas. A follow-up visit is included for heavy infestations.",
+      "badge": null,
+      "highlights": [
+        "Gel baiting",
+        "Kitchen-safe method",
+        "Scope explained before booking"
+      ],
+      "includes": [
+        "Inspection",
+        "Gel and spray treatment",
+        "Package-scope treatment"
+      ],
+      "excludes": [
+        "Fumigation",
+        "Cabinet emptying"
+      ],
+      "packages": [
+        {
+          "id": "cockroach-treatment-p1",
+          "name": "Standard",
+          "price": 699,
+          "durationMins": 60,
+          "description": "Kitchen and bathroom",
+          "popular": true
+        },
+        {
+          "id": "cockroach-treatment-p2",
+          "name": "Kitchen focus",
+          "price": 899,
+          "durationMins": 75,
+          "description": "Extra gel points",
+          "popular": false
+        }
+      ],
+      "popular": false,
+      "rating": 4.7,
+      "reviewCount": 1320
+    },
+    {
+      "slug": "termite-treatment",
+      "name": "Termite Treatment",
+      "categorySlug": "pest-control",
+      "summary": "Drill-fill-seal treatment for active termite trails.",
+      "description": "We trace visible termite activity, drill and inject approved termiticide, and seal treated points as per the selected package scope.",
+      "badge": null,
+      "highlights": [
+        "Drill-fill-seal method",
+        "Inspection-led treatment scope",
+        "Skirting and frame treatment"
+      ],
+      "includes": [
+        "Inspection and tracing",
+        "Drilling and injection",
+        "Sealing after treatment"
+      ],
+      "excludes": [
+        "Structural carpentry repair",
+        "Full pre-construction treatment"
+      ],
+      "packages": [
+        {
+          "id": "termite-treatment-p1",
+          "name": "Spot treatment",
+          "price": 1499,
+          "durationMins": 120,
+          "description": "One affected area",
+          "popular": true
+        },
+        {
+          "id": "termite-treatment-p2",
+          "name": "Full home",
+          "price": 4499,
+          "durationMins": 240,
+          "description": "Skirting and frames across the home",
+          "popular": false
+        }
+      ],
+      "popular": false,
+      "rating": 4.6,
+      "reviewCount": 480
+    },
+    {
+      "slug": "bed-bug-treatment",
+      "name": "Bed Bug Treatment",
+      "categorySlug": "pest-control",
+      "summary": "Two-round treatment for mattresses, beds and sofas.",
+      "description": "A focused two-visit treatment that targets mattresses, bed frames and soft furniture. Preparation guidance is shared before the visit.",
+      "badge": null,
+      "highlights": [
+        "Two-round treatment",
+        "Mattress and frame focus",
+        "Preparation guide"
+      ],
+      "includes": [
+        "Inspection",
+        "Two treatment visits",
+        "Post-treatment guidance"
+      ],
+      "excludes": [
+        "Laundry or upholstery replacement",
+        "Furniture disposal"
+      ],
+      "packages": [
+        {
+          "id": "bed-bug-treatment-p1",
+          "name": "1 room",
+          "price": 999,
+          "durationMins": 90,
+          "description": "One bedroom",
+          "popular": true
+        },
+        {
+          "id": "bed-bug-treatment-p2",
+          "name": "2 rooms",
+          "price": 1699,
+          "durationMins": 150,
+          "description": "Two bedrooms",
+          "popular": false
+        }
+      ],
+      "popular": false,
+      "rating": 4.5,
+      "reviewCount": 390
+    },
+    {
+      "slug": "switch-socket-repair",
+      "name": "Switch & Socket Repair",
+      "categorySlug": "electrician",
+      "summary": "Fix sparking switches, loose sockets and dead points.",
+      "description": "An electrician checks the point, replaces faulty switches or sockets where possible, and verifies basic operation before leaving. Parts are quoted separately when needed.",
+      "badge": "Quick fix",
+      "highlights": [
+        "Safety-first diagnosis",
+        "Book an available slot online",
+        "Genuine replacement parts"
+      ],
+      "includes": [
+        "Point diagnosis",
+        "Switch or socket replacement labour",
+        "Safety check"
+      ],
+      "excludes": [
+        "Cost of switches and sockets",
+        "Rewiring of the full home"
+      ],
+      "packages": [
+        {
+          "id": "switch-socket-repair-p1",
+          "name": "Single point",
+          "price": 149,
+          "durationMins": 30,
+          "description": "One switch or socket",
+          "popular": true
+        },
+        {
+          "id": "switch-socket-repair-p2",
+          "name": "Up to 5 points",
+          "price": 599,
+          "durationMins": 90,
+          "description": "Best value for multiple fixes",
+          "popular": false
+        },
+        {
+          "id": "switch-socket-repair-p3",
+          "name": "Full room",
+          "price": 999,
+          "durationMins": 150,
+          "description": "All points in one room",
+          "popular": false
+        }
+      ],
+      "popular": true,
+      "rating": 4.8,
+      "reviewCount": 3120
+    },
+    {
+      "slug": "fan-installation",
+      "name": "Fan Installation",
+      "categorySlug": "electrician",
+      "summary": "Ceiling fan install, replacement and regulator wiring.",
+      "description": "Professional installation with secure mounting, blade balancing and regulator wiring. Old fan removal is included when you replace an existing unit.",
+      "badge": null,
+      "highlights": [
+        "Secure ceiling mounting",
+        "Blade balancing",
+        "Old fan removal included"
+      ],
+      "includes": [
+        "Mounting and wiring",
+        "Regulator connection",
+        "Function test"
+      ],
+      "excludes": [
+        "Ceiling fan unit and regulator",
+        "False-ceiling cut-outs"
+      ],
+      "packages": [
+        {
+          "id": "fan-installation-p1",
+          "name": "Fan installation",
+          "price": 249,
+          "durationMins": 45,
+          "description": "One ceiling fan",
+          "popular": true
+        },
+        {
+          "id": "fan-installation-p2",
+          "name": "Fan + regulator",
+          "price": 349,
+          "durationMins": 60,
+          "description": "Includes regulator wiring",
+          "popular": false
+        }
+      ],
+      "popular": false,
+      "rating": 4.7,
+      "reviewCount": 1440
+    },
+    {
+      "slug": "light-fixture-installation",
+      "name": "Light & Fixture Installation",
+      "categorySlug": "electrician",
+      "summary": "Hang pendant lights, battens, profile lights and wall fixtures.",
+      "description": "Installation of indoor light fixtures with correct load checks. We handle ceiling roses, battens, pendants and wall-mounted fixtures.",
+      "badge": null,
+      "highlights": [
+        "Load and earthing check",
+        "Clean cable routing",
+        "Indoor fixtures"
+      ],
+      "includes": [
+        "Fixture mounting",
+        "Wiring connection",
+        "Lighting test"
+      ],
+      "excludes": [
+        "Cost of fixtures",
+        "Chandelier rigging above 10 kg"
+      ],
+      "packages": [
+        {
+          "id": "light-fixture-installation-p1",
+          "name": "Single fixture",
+          "price": 199,
+          "durationMins": 30,
+          "description": "One light point",
+          "popular": true
+        },
+        {
+          "id": "light-fixture-installation-p2",
+          "name": "Up to 4 fixtures",
+          "price": 649,
+          "durationMins": 90,
+          "description": "Best for a room refresh",
+          "popular": false
+        }
+      ],
+      "popular": false,
+      "rating": 4.7,
+      "reviewCount": 980
+    },
+    {
+      "slug": "wiring-inspection",
+      "name": "Wiring Inspection & Repair",
+      "categorySlug": "electrician",
+      "summary": "Trace tripping circuits and get a written safety check.",
+      "description": "We test circuits, inspect the distribution board and identify overload or earthing issues. Minor repairs can be completed in the same visit.",
+      "badge": null,
+      "highlights": [
+        "Circuit and MCB testing",
+        "Earthing check",
+        "Written findings"
+      ],
+      "includes": [
+        "Distribution board inspection",
+        "Circuit testing",
+        "Minor point repair"
+      ],
+      "excludes": [
+        "Full-home rewiring",
+        "Replacement MCBs and wiring material"
+      ],
+      "packages": [
+        {
+          "id": "wiring-inspection-p1",
+          "name": "Inspection",
+          "price": 499,
+          "durationMins": 60,
+          "description": "Full-home electrical safety check",
+          "popular": true
+        },
+        {
+          "id": "wiring-inspection-p2",
+          "name": "Inspection + repairs",
+          "price": 999,
+          "durationMins": 120,
+          "description": "Includes up to 2 minor point repairs",
+          "popular": false
+        }
+      ],
+      "popular": false,
+      "rating": 4.8,
+      "reviewCount": 560
+    },
+    {
+      "slug": "inverter-installation",
+      "name": "Inverter & Stabilizer Installation",
+      "categorySlug": "electrician",
+      "summary": "Wall-mount inverters, stabilizers and battery connections.",
+      "description": "Safe installation of inverters, stabilizers and batteries with proper ventilation, cable sizing and test runs.",
+      "badge": null,
+      "highlights": [
+        "Correct cable sizing",
+        "Ventilation check",
+        "Test run included"
+      ],
+      "includes": [
+        "Wall mounting",
+        "Battery and mains connection",
+        "Load test"
+      ],
+      "excludes": [
+        "Inverter, battery and stabilizer units",
+        "Dedicated new circuit wiring"
+      ],
+      "packages": [
+        {
+          "id": "inverter-installation-p1",
+          "name": "Standard installation",
+          "price": 599,
+          "durationMins": 90,
+          "description": "Inverter or stabilizer",
+          "popular": true
+        },
+        {
+          "id": "inverter-installation-p2",
+          "name": "With new wiring",
+          "price": 899,
+          "durationMins": 150,
+          "description": "Includes up to 10 m of conduit wiring",
+          "popular": false
+        }
+      ],
+      "popular": false,
+      "rating": 4.7,
+      "reviewCount": 410
+    },
+    {
+      "slug": "tap-mixer-repair",
+      "name": "Tap & Mixer Repair",
+      "categorySlug": "plumbing",
+      "summary": "Stop drips and fix stiff or leaking mixers.",
+      "description": "Diagnosis and repair of leaking taps, worn washers and stiff mixer cartridges. Replacement parts are quoted before work begins.",
+      "badge": null,
+      "highlights": [
+        "Drip and leak fix",
+        "Cartridge replacement",
+        "Clean workspace"
+      ],
+      "includes": [
+        "Diagnosis",
+        "Washer or cartridge replacement labour",
+        "Leak test"
+      ],
+      "excludes": [
+        "Cost of taps and cartridges",
+        "Wall breaking"
+      ],
+      "packages": [
+        {
+          "id": "tap-mixer-repair-p1",
+          "name": "Single tap",
+          "price": 199,
+          "durationMins": 30,
+          "description": "One tap or mixer",
+          "popular": true
+        },
+        {
+          "id": "tap-mixer-repair-p2",
+          "name": "Two taps",
+          "price": 349,
+          "durationMins": 60,
+          "description": "Best for kitchen and bathroom",
+          "popular": false
+        }
+      ],
+      "popular": true,
+      "rating": 4.8,
+      "reviewCount": 2380
+    },
+    {
+      "slug": "leak-detection-repair",
+      "name": "Leak Detection & Repair",
+      "categorySlug": "plumbing",
+      "summary": "Find hidden leaks and repair exposed pipework.",
+      "description": "Pressure checks and visual tracing to locate leaks. We repair exposed pipes and joints and advise on concealed leaks that need civil work.",
+      "badge": null,
+      "highlights": [
+        "Non-destructive checks first",
+        "Joint and pipe repair",
+        "Clear repair report"
+      ],
+      "includes": [
+        "Leak tracing",
+        "Exposed pipe/joint repair",
+        "Post-repair pressure test"
+      ],
+      "excludes": [
+        "Breaking walls or floors",
+        "Waterproofing work"
+      ],
+      "packages": [
+        {
+          "id": "leak-detection-repair-p1",
+          "name": "Standard leak",
+          "price": 399,
+          "durationMins": 60,
+          "description": "Exposed pipe or joint",
+          "popular": true
+        },
+        {
+          "id": "leak-detection-repair-p2",
+          "name": "Concealed leak",
+          "price": 799,
+          "durationMins": 120,
+          "description": "Includes minor access work",
+          "popular": false
+        }
+      ],
+      "popular": false,
+      "rating": 4.6,
+      "reviewCount": 720
+    },
+    {
+      "slug": "drain-unclogging",
+      "name": "Drain Unclogging",
+      "categorySlug": "plumbing",
+      "summary": "Clear slow sinks, smelly drains and blocked main lines.",
+      "description": "Mechanical snake and jetting tools clear grease, hair and debris. We test flow and clean the area before finishing.",
+      "badge": null,
+      "highlights": [
+        "Mechanical clearing",
+        "Odour treatment",
+        "Flow test"
+      ],
+      "includes": [
+        "Blockage clearing",
+        "Drain flush",
+        "Cleanup"
+      ],
+      "excludes": [
+        "Pipe replacement",
+        "Septic tank emptying"
+      ],
+      "packages": [
+        {
+          "id": "drain-unclogging-p1",
+          "name": "Kitchen sink",
+          "price": 349,
+          "durationMins": 45,
+          "description": "One sink line",
+          "popular": true
+        },
+        {
+          "id": "drain-unclogging-p2",
+          "name": "Bathroom drain",
+          "price": 399,
+          "durationMins": 45,
+          "description": "One floor or shower drain",
+          "popular": false
+        },
+        {
+          "id": "drain-unclogging-p3",
+          "name": "Main line",
+          "price": 699,
+          "durationMins": 90,
+          "description": "Main drainage line",
+          "popular": false
+        }
+      ],
+      "popular": true,
+      "rating": 4.7,
+      "reviewCount": 1650
+    },
+    {
+      "slug": "toilet-flush-repair",
+      "name": "Toilet & Flush Repair",
+      "categorySlug": "plumbing",
+      "summary": "Fix running flush, weak flush and leaking seats.",
+      "description": "Repair of flush tanks, fill valves, seats and minor leaks. We carry common spares and quote anything extra upfront.",
+      "badge": null,
+      "highlights": [
+        "Running-flush fix",
+        "Valve replacement",
+        "Leak test"
+      ],
+      "includes": [
+        "Diagnosis",
+        "Repair labour",
+        "Leak and flush test"
+      ],
+      "excludes": [
+        "Cost of new sanitaryware",
+        "Floor or wall breaking"
+      ],
+      "packages": [
+        {
+          "id": "toilet-flush-repair-p1",
+          "name": "Standard repair",
+          "price": 449,
+          "durationMins": 60,
+          "description": "Flush or minor leak",
+          "popular": true
+        },
+        {
+          "id": "toilet-flush-repair-p2",
+          "name": "Complete overhaul",
+          "price": 899,
+          "durationMins": 120,
+          "description": "Tank internals and seat",
+          "popular": false
+        }
+      ],
+      "popular": false,
+      "rating": 4.6,
+      "reviewCount": 690
+    },
+    {
+      "slug": "water-tank-cleaning",
+      "name": "Water Tank Cleaning",
+      "categorySlug": "plumbing",
+      "summary": "Drain, scrub and disinfect overhead or underground tanks.",
+      "description": "Tanks are drained, scrubbed, rinsed and disinfected. Sludge removal is included within the selected package scope.",
+      "badge": null,
+      "highlights": [
+        "Sludge removal",
+        "Food-grade disinfectant",
+        "Scope confirmed before visit"
+      ],
+      "includes": [
+        "Draining and scrubbing",
+        "Rinse and disinfection",
+        "Photo documentation"
+      ],
+      "excludes": [
+        "Tank repairs",
+        "Pump servicing"
+      ],
+      "packages": [
+        {
+          "id": "water-tank-cleaning-p1",
+          "name": "Up to 500 L",
+          "price": 699,
+          "durationMins": 90,
+          "description": "Overhead or underground",
+          "popular": true
+        },
+        {
+          "id": "water-tank-cleaning-p2",
+          "name": "500 - 1000 L",
+          "price": 999,
+          "durationMins": 120,
+          "description": "Larger single tank",
+          "popular": false
+        }
+      ],
+      "popular": false,
+      "rating": 4.7,
+      "reviewCount": 850
+    }
+  ]
+}

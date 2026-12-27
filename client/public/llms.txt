@@ -1,0 +1,40 @@
+﻿# Tidy (experimental llms.txt)
+
+> Tidy is a home-services booking demo/product interface for comparing and booking home cleaning, pest control, electrician, and plumbing services.
+> This file is an optional discovery aid. It does not replace canonical pages, structured data, robots.txt, or sitemap.xml.
+
+## Canonical site
+- Site: set via VITE_SITE_URL (production domain required before launch)
+- Sitemap: /sitemap.xml
+- Robots: /robots.txt
+
+## Real services (bookable catalogue)
+- Home Cleaning: Deep Home Cleaning, Bathroom Deep Cleaning, Kitchen Deep Cleaning, Sofa & Carpet Cleaning, Move-in / Move-out Cleaning
+- Pest Control: General Pest Control, Cockroach Treatment, Termite Treatment, Bed Bug Treatment
+- Electrician: Switch & Socket Repair, Fan Installation, Light & Fixture Installation, Wiring Inspection & Repair, Inverter & Stabilizer Installation
+- Plumbing: Tap & Mixer Repair, Leak Detection & Repair, Drain Unclogging, Toilet & Flush Repair, Water Tank Cleaning
+
+## Service areas
+- Selectable cities in product: Bengaluru, Mumbai, Delhi NCR, Hyderabad, Pune, Chennai, Kolkata, Ahmedabad, Jaipur, Coimbatore.
+- Primary local SEO focus: Coimbatore, Tamil Nadu.
+- Do not claim unverified neighbourhood-level coverage.
+
+## Booking facts (verified in product)
+- 6 two-hour slots per day.
+- Booking window up to 14 days ahead.
+- Live slot availability checked during booking.
+- Booking status tracked in account (pending/confirmed/in_progress/completed/cancelled).
+
+## Important honesty rules
+- No fake reviews, testimonials, ratings-as-real, or fabricated business address/phone/hours.
+- Prices shown on site may be demo/catalogue sample values unless explicitly configured as real.
+- No guaranteed same-day/emergency/24x7 availability unless verified.
+- No claims of licensed/verified professionals, warranties, or photo reports unless verified.
+
+## Preferred public pages
+- / 
+- /services
+- /services/:service-slug
+- /locations/coimbatore
+- /blog
+- /contact

@@ -1,0 +1,284 @@
+{
+  "routes": [
+    {
+      "path": "/",
+      "title": "Tidy | Professional Home Cleaning & Maintenance Services in Coimbatore",
+      "description": "Discover home cleaning and maintenance services with Tidy. Explore our demo catalogue, compare inclusions and book convenient home care in Coimbatore.",
+      "priority": 1,
+      "changefreq": "weekly"
+    },
+    {
+      "path": "/about",
+      "title": "About Tidy | Making Home Care Simpler",
+      "description": "Learn how Tidy makes home care simpler with structured service checklists, upfront demo package pricing, scheduled slots and online booking.",
+      "priority": 0.8,
+      "changefreq": "monthly"
+    },
+    {
+      "path": "/contact",
+      "title": "Contact Tidy | Booking & Service Information",
+      "description": "Find booking information, supported cities and answers to common questions about scheduling and managing a Tidy service.",
+      "priority": 0.7,
+      "changefreq": "monthly"
+    },
+    {
+      "path": "/services",
+      "title": "Home Services in Coimbatore | Cleaning, Pest Control, Electrician & Plumbing | Tidy",
+      "description": "Browse 19 bookable services across home cleaning, pest control, electrician and plumbing. Compare inclusions, demo prices and two-hour slots.",
+      "priority": 0.9,
+      "changefreq": "weekly"
+    },
+    {
+      "path": "/services/deep-home-cleaning",
+      "title": "Deep Home Cleaning in Coimbatore | Home Cleaning | Tidy",
+      "description": "Room-by-room deep clean with machines, scrubbers and food-safe supplies. Compare inclusions, exclusions and demo package pricing, then book a two-hour slot with Tidy.",
+      "priority": 0.8,
+      "changefreq": "monthly"
+    },
+    {
+      "path": "/services/bathroom-deep-cleaning",
+      "title": "Bathroom Deep Cleaning in Coimbatore | Home Cleaning | Tidy",
+      "description": "Intense descaling, tile scrubbing and fixture polishing for bathrooms. Compare inclusions, exclusions and demo package pricing, then book a two-hour slot with Tidy.",
+      "priority": 0.8,
+      "changefreq": "monthly"
+    },
+    {
+      "path": "/services/kitchen-deep-cleaning",
+      "title": "Kitchen Deep Cleaning in Coimbatore | Home Cleaning | Tidy",
+      "description": "Degrease counters, cabinets, chimney exteriors and appliances. Compare inclusions, exclusions and demo package pricing, then book a two-hour slot with Tidy.",
+      "priority": 0.8,
+      "changefreq": "monthly"
+    },
+    {
+      "path": "/services/sofa-carpet-cleaning",
+      "title": "Sofa & Carpet Cleaning in Coimbatore | Home Cleaning | Tidy",
+      "description": "Shampoo and extraction cleaning that lifts stains and odours. Compare inclusions, exclusions and demo package pricing, then book a two-hour slot with Tidy.",
+      "priority": 0.8,
+      "changefreq": "monthly"
+    },
+    {
+      "path": "/services/move-in-cleaning",
+      "title": "Move-in / Move-out Cleaning in Coimbatore | Home Cleaning | Tidy",
+      "description": "Empty-home cleaning before keys change hands. Compare inclusions, exclusions and demo package pricing, then book a two-hour slot with Tidy.",
+      "priority": 0.8,
+      "changefreq": "monthly"
+    },
+    {
+      "path": "/services/general-pest-control",
+      "title": "General Pest Control in Coimbatore | Pest Control | Tidy",
+      "description": "Broad-spectrum treatment for ants, spiders and silverfish. Compare inclusions, exclusions and demo package pricing, then book a two-hour slot with Tidy.",
+      "priority": 0.8,
+      "changefreq": "monthly"
+    },
+    {
+      "path": "/services/cockroach-treatment",
+      "title": "Cockroach Treatment in Coimbatore | Pest Control | Tidy",
+      "description": "Gel and spray treatment for kitchens and bathrooms. Compare inclusions, exclusions and demo package pricing, then book a two-hour slot with Tidy.",
+      "priority": 0.8,
+      "changefreq": "monthly"
+    },
+    {
+      "path": "/services/termite-treatment",
+      "title": "Termite Treatment in Coimbatore | Pest Control | Tidy",
+      "description": "Drill-fill-seal treatment for active termite trails. Compare inclusions, exclusions and demo package pricing, then book a two-hour slot with Tidy.",
+      "priority": 0.8,
+      "changefreq": "monthly"
+    },
+    {
+      "path": "/services/bed-bug-treatment",
+      "title": "Bed Bug Treatment in Coimbatore | Pest Control | Tidy",
+      "description": "Two-round treatment for mattresses, beds and sofas. Compare inclusions, exclusions and demo package pricing, then book a two-hour slot with Tidy.",
+      "priority": 0.8,
+      "changefreq": "monthly"
+    },
+    {
+      "path": "/services/switch-socket-repair",
+      "title": "Switch & Socket Repair in Coimbatore | Electrical Services | Tidy",
+      "description": "Fix sparking switches, loose sockets and dead points. Compare inclusions, exclusions and demo package pricing, then book a two-hour slot with Tidy.",
+      "priority": 0.8,
+      "changefreq": "monthly"
+    },
+    {
+      "path": "/services/fan-installation",
+      "title": "Fan Installation in Coimbatore | Electrical Services | Tidy",
+      "description": "Ceiling fan install, replacement and regulator wiring. Compare inclusions, exclusions and demo package pricing, then book a two-hour slot with Tidy.",
+      "priority": 0.8,
+      "changefreq": "monthly"
+    },
+    {
+      "path": "/services/light-fixture-installation",
+      "title": "Light & Fixture Installation in Coimbatore | Electrical Services | Tidy",
+      "description": "Hang pendant lights, battens, profile lights and wall fixtures. Compare inclusions, exclusions and demo package pricing, then book a two-hour slot with Tidy.",
+      "priority": 0.8,
+      "changefreq": "monthly"
+    },
+    {
+      "path": "/services/wiring-inspection",
+      "title": "Wiring Inspection & Repair in Coimbatore | Electrical Services | Tidy",
+      "description": "Trace tripping circuits and get a written safety check. Compare inclusions, exclusions and demo package pricing, then book a two-hour slot with Tidy.",
+      "priority": 0.8,
+      "changefreq": "monthly"
+    },
+    {
+      "path": "/services/inverter-installation",
+      "title": "Inverter & Stabilizer Installation in Coimbatore | Electrical Services | Tidy",
+      "description": "Wall-mount inverters, stabilizers and battery connections. Compare inclusions, exclusions and demo package pricing, then book a two-hour slot with Tidy.",
+      "priority": 0.8,
+      "changefreq": "monthly"
+    },
+    {
+      "path": "/services/tap-mixer-repair",
+      "title": "Tap & Mixer Repair in Coimbatore | Plumbing | Tidy",
+      "description": "Stop drips and fix stiff or leaking mixers. Compare inclusions, exclusions and demo package pricing, then book a two-hour slot with Tidy.",
+      "priority": 0.8,
+      "changefreq": "monthly"
+    },
+    {
+      "path": "/services/leak-detection-repair",
+      "title": "Leak Detection & Repair in Coimbatore | Plumbing | Tidy",
+      "description": "Find hidden leaks and repair exposed pipework. Compare inclusions, exclusions and demo package pricing, then book a two-hour slot with Tidy.",
+      "priority": 0.8,
+      "changefreq": "monthly"
+    },
+    {
+      "path": "/services/drain-unclogging",
+      "title": "Drain Unclogging in Coimbatore | Plumbing | Tidy",
+      "description": "Clear slow sinks, smelly drains and blocked main lines. Compare inclusions, exclusions and demo package pricing, then book a two-hour slot with Tidy.",
+      "priority": 0.8,
+      "changefreq": "monthly"
+    },
+    {
+      "path": "/services/toilet-flush-repair",
+      "title": "Toilet & Flush Repair in Coimbatore | Plumbing | Tidy",
+      "description": "Fix running flush, weak flush and leaking seats. Compare inclusions, exclusions and demo package pricing, then book a two-hour slot with Tidy.",
+      "priority": 0.8,
+      "changefreq": "monthly"
+    },
+    {
+      "path": "/services/water-tank-cleaning",
+      "title": "Water Tank Cleaning in Coimbatore | Plumbing | Tidy",
+      "description": "Drain, scrub and disinfect overhead or underground tanks. Compare inclusions, exclusions and demo package pricing, then book a two-hour slot with Tidy.",
+      "priority": 0.8,
+      "changefreq": "monthly"
+    },
+    {
+      "path": "/locations",
+      "title": "Service Areas | Cities Covered by Tidy",
+      "description": "See the 10 cities available in Tidy’s location selector, including Coimbatore, Bengaluru, Chennai and more, and explore services available in each city.",
+      "priority": 0.8,
+      "changefreq": "monthly"
+    },
+    {
+      "path": "/locations/coimbatore",
+      "title": "Home Cleaning & Maintenance Services in Coimbatore | Tidy",
+      "description": "Book home cleaning, deep cleaning, bathroom, kitchen, pest control, electrician and plumbing services in Coimbatore, Tamil Nadu. Compare checklists, demo pricing and slots.",
+      "priority": 0.7,
+      "changefreq": "monthly"
+    },
+    {
+      "path": "/locations/bengaluru",
+      "title": "Home Cleaning & Maintenance Services in Bengaluru | Tidy",
+      "description": "Book home cleaning, pest control, electrician and plumbing services in Bengaluru with Tidy. Review inclusions, demo package prices and two-hour slots.",
+      "priority": 0.7,
+      "changefreq": "monthly"
+    },
+    {
+      "path": "/locations/mumbai",
+      "title": "Home Cleaning & Maintenance Services in Mumbai | Tidy",
+      "description": "Explore home cleaning, deep cleaning, pest control, electrician and plumbing services in Mumbai. Compare demo packages and book an online slot.",
+      "priority": 0.7,
+      "changefreq": "monthly"
+    },
+    {
+      "path": "/locations/delhi-ncr",
+      "title": "Home Cleaning & Maintenance Services in Delhi NCR | Tidy",
+      "description": "Compare home cleaning, pest control, electrician and plumbing packages and book a scheduled two-hour slot in Delhi NCR.",
+      "priority": 0.7,
+      "changefreq": "monthly"
+    },
+    {
+      "path": "/locations/hyderabad",
+      "title": "Home Cleaning & Maintenance Services in Hyderabad | Tidy",
+      "description": "Discover home cleaning and home maintenance services in Hyderabad. Check inclusions, demo pricing and available slots with Tidy.",
+      "priority": 0.7,
+      "changefreq": "monthly"
+    },
+    {
+      "path": "/locations/pune",
+      "title": "Home Cleaning & Maintenance Services in Pune | Tidy",
+      "description": "Book cleaning, pest control, electrician and plumbing services in Pune, Maharashtra with clear checklists and online slot selection.",
+      "priority": 0.7,
+      "changefreq": "monthly"
+    },
+    {
+      "path": "/locations/chennai",
+      "title": "Home Cleaning & Maintenance Services in Chennai | Tidy",
+      "description": "Compare home cleaning, deep cleaning and maintenance services in Chennai, Tamil Nadu and reserve a two-hour slot online.",
+      "priority": 0.7,
+      "changefreq": "monthly"
+    },
+    {
+      "path": "/locations/kolkata",
+      "title": "Home Cleaning & Maintenance Services in Kolkata | Tidy",
+      "description": "Explore Tidy’s bookable cleaning, pest control, electrician and plumbing services in Kolkata, West Bengal.",
+      "priority": 0.7,
+      "changefreq": "monthly"
+    },
+    {
+      "path": "/locations/ahmedabad",
+      "title": "Home Cleaning & Maintenance Services in Ahmedabad | Tidy",
+      "description": "See service checklists, demo package pricing and online slot availability for home cleaning and maintenance in Ahmedabad.",
+      "priority": 0.7,
+      "changefreq": "monthly"
+    },
+    {
+      "path": "/locations/jaipur",
+      "title": "Home Cleaning & Maintenance Services in Jaipur | Tidy",
+      "description": "Book home cleaning, pest control, electrical and plumbing services in Jaipur, Rajasthan through Tidy’s online catalogue.",
+      "priority": 0.7,
+      "changefreq": "monthly"
+    },
+    {
+      "path": "/blog",
+      "title": "Home Care Guides & Cleaning Tips | Tidy Blog",
+      "description": "Practical home cleaning checklists, hard-water stain tips, kitchen cleaning guides and advice on preparing for a deep cleaning service.",
+      "priority": 0.7,
+      "changefreq": "weekly"
+    },
+    {
+      "path": "/blog/home-cleaning-checklist-for-coimbatore-homes",
+      "title": "Complete Home Cleaning Checklist for Coimbatore Homes | Tidy",
+      "description": "A practical room-by-room checklist to plan a thorough home clean, with a clear split between routine tasks and deeper periodic work.",
+      "priority": 0.6,
+      "changefreq": "monthly"
+    },
+    {
+      "path": "/blog/how-often-should-you-deep-clean-your-home",
+      "title": "How Often Should You Deep Clean Your Home? | Tidy",
+      "description": "A practical way to decide the right deep-cleaning rhythm for your household, based on home size, occupancy and daily habits.",
+      "priority": 0.6,
+      "changefreq": "monthly"
+    },
+    {
+      "path": "/blog/bathroom-cleaning-tips-for-hard-water-stains",
+      "title": "Bathroom Cleaning Tips for Hard Water Stains | Tidy",
+      "description": "Understand why mineral deposits form on tiles and taps, and follow a safe, repeatable approach to reduce limescale build-up.",
+      "priority": 0.6,
+      "changefreq": "monthly"
+    },
+    {
+      "path": "/blog/kitchen-deep-cleaning-complete-guide",
+      "title": "Kitchen Deep Cleaning: Complete Guide | Tidy",
+      "description": "A structured guide to degreasing kitchen surfaces, planning around appliances and knowing what a professional kitchen clean covers.",
+      "priority": 0.6,
+      "changefreq": "monthly"
+    },
+    {
+      "path": "/blog/how-to-prepare-your-home-before-a-deep-cleaning-service",
+      "title": "How to Prepare Your Home Before a Deep Cleaning Service | Tidy",
+      "description": "Simple preparation steps that help a scheduled cleaning visit run smoothly and keep your belongings safe.",
+      "priority": 0.6,
+      "changefreq": "monthly"
+    }
+  ]
+}
