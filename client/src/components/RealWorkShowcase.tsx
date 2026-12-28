@@ -223,7 +223,7 @@ export function RealWorkShowcase({
               <Play className="h-3.5 w-3.5 fill-brand-300" /> Watch us in action
             </p>
             <h3 className="mt-2 font-display text-2xl font-semibold leading-tight sm:text-3xl">
-              Real cleaning reels from the field.
+              Excellence in every sweep, transforming spaces for enhancing living.
             </h3>
             <p className="mt-3 max-w-md text-sm leading-relaxed text-cream/65">
               From commercial glass facades in Coimbatore to specialty tank detailing, see our team
